@@ -1185,7 +1185,7 @@
       <desc lang="EN">Play Shoutcast radio streams without a mysqueezebox.com account.</desc>
       <title lang="EN">SHOUTcast Directory</title>
     </plugin>
-    <plugin name="RadioHelsinki" category="musicservices" creator="Miska" installations="25" link="https://github.com/patapovich/rh-ondemand-lyrion" maxTarget="*" minTarget="8.2" sha="ed649061cfa22366ac6394a869a7844bc8fe881e" url="https://github.com/patapovich/rh-ondemand-lyrion/releases/download/v1.4.0/RadioHelsinki-1.4.0.zip" version="1.4.0">
+    <plugin name="RadioHelsinki" category="musicservices" creator="Miska" installations="25" link="https://github.com/patapovich/rh-ondemand-lyrion" maxTarget="*" minTarget="8.2" sha="02d711d3e8df395ab70628f58ff18c31fa5fc9c5" url="https://github.com/patapovich/rh-ondemand-lyrion/releases/download/v1.4.2/RadioHelsinki-1.4.2.zip" version="1.4.2">
       <desc lang="EN">Browse and play Radio Helsinki on-demand programs, podcasts and clips.</desc>
       <desc lang="FI">Selaa ja kuuntele Radio Helsingin ohjelmia, podcasteja ja klippejä.</desc>
       <title lang="EN">Radio Helsinki</title>
