@@ -1150,8 +1150,8 @@
       <desc lang="EN">Automate transcoding and resampling</desc>
       <title lang="EN">C-3PO Transcoding Helper</title>
     </plugin>
-    <plugin name="AlbumMix" category="playlists" creator="Matt Koopmans" installations="33" link="https://github.com/mattkoopmans/lms-albummix" maxTarget="*" minTarget="8.0" sha="73ca1b5f90cbd483f35512479b63189629cfe109" url="https://raw.githubusercontent.com/mattkoopmans/lms-albummix/main/releases/AlbumMix-2.0.zip" version="2.0">
-      <desc lang="EN">Creates continuous, discovery-driven playlists from any seed album using Last.fm track similarity. Plays albums from your local library or online services (TIDAL, Spotify).</desc>
+    <plugin name="AlbumMix" category="playlists" creator="Matt Koopmans" installations="33" link="https://github.com/mattkoopmans/lms-albummix" maxTarget="*" minTarget="8.0" sha="7a326959ffae87fcd36a637ad68e4e13b5472c6c" url="https://raw.githubusercontent.com/mattkoopmans/lms-albummix/main/releases/AlbumMix-2.2.1.zip" version="2.2.1">
+      <desc lang="EN">Creates continuous, discovery-driven playlists from any seed album using ListenBrainz or Last.fm similarity. Plays albums from your local library or online services (TIDAL; Spotify via Spotty/SpotOn is experimental).</desc>
       <title lang="EN">Album Mix</title>
     </plugin>
     <plugin name="TIDAL" category="musicservices" creator="Michael Herger, philippe_44" icon="https://raw.githubusercontent.com/michaelherger/lms-plugin-tidal/main/HTML/EN/plugins/TIDAL/html/tidal_MTL_svg_tidal.png" installations="2440" link="https://github.com/michaelherger/lms-plugin-tidal" maxTarget="*" minTarget="8.3" sha="c8a2ee1688023ad0845a445f5e4a75aec9d6e555" url="https://github.com/michaelherger/lms-plugin-tidal/releases/download/1.11.1/TIDAL.zip" version="1.11.1">
