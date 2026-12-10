@@ -1087,7 +1087,7 @@
       <title lang="FR">Rendre du texte non-latin sur la famille Squeezebox Classic</title>
       <title lang="NL">Niet-Latijnse tekst weergeven op de Squeezebox Classic-familie</title>
     </plugin>
-    <plugin name="Qobuz" category="musicservices" creator="Pierre Beck / Michael Herger / darrell / SamY / sveninndh" icon="https://raw.githubusercontent.com/LMS-Community/plugin-Qobuz/master/HTML/EN/plugins/Qobuz/html/images/icon.png" installations="2865" link="https://github.com/LMS-Community/plugin-Qobuz" maxTarget="*" minTarget="7.9" sha="586b6517e53a673610367252dd15201772ea1bf9" url="https://github.com/LMS-Community/plugin-Qobuz/releases/download/3.7.4/Qobuz.zip" version="3.7.4">
+    <plugin name="Qobuz" category="musicservices" creator="Pierre Beck / Michael Herger / darrell / SamY / sveninndh" icon="https://raw.githubusercontent.com/LMS-Community/plugin-Qobuz/master/HTML/EN/plugins/Qobuz/html/images/icon.png" installations="2865" link="https://github.com/LMS-Community/plugin-Qobuz" maxTarget="*" minTarget="7.9" sha="3811b91ce953195dfb7e06e3e76ea21b7904a861" url="https://github.com/LMS-Community/plugin-Qobuz/releases/download/3.7.5/Qobuz.zip" version="3.7.5">
       <desc lang="EN">Stream Qobuz to your Squeezebox.</desc>
       <title lang="EN">Qobuz</title>
     </plugin>
@@ -1166,7 +1166,7 @@
       <desc lang="EN">Build a saved playlist of an artist's actual hits from your own library. Uses Last.fm popularity data to pick the tracks, then matches them against the music you already own. Includes similar-artist expansion and a basket for combining several artists.</desc>
       <title lang="EN">Hits Playlist</title>
     </plugin>
-    <plugin name="MobileTranscode" category="misc" creator="Eric Miller (mtxmiller)" email="ericlmiller@gmail.com" installations="158" link="https://github.com/mtxmiller/MobileTranscode" maxTarget="9.*" minTarget="7.9" sha="d1dacdd1a203ca32bea576902b1648a95e92476d" url="https://github.com/mtxmiller/MobileTranscode/releases/download/v1.5.6/MobileTranscode-1.5.6.zip" version="1.5.6">
+    <plugin name="MobileTranscode" category="misc" creator="Eric Miller (mtxmiller)" email="ericlmiller@gmail.com" installations="158" link="https://github.com/mtxmiller/MobileTranscode" maxTarget="9.*" minTarget="7.9" sha="d6bf1b3f6d013cf339e559a5cc69ec496df5f71d" url="https://github.com/mtxmiller/MobileTranscode/releases/download/v1.5.7/MobileTranscode-1.5.7.zip" version="1.5.7">
       <desc lang="EN">Optimized custom-convert.conf rules for mobile Lyrion clients (LyrPlay). Enables MP3 (320kbps), WAV, Opus and OGG Vorbis transcoding, and Opus/Ogg downloads for LyrPlay offline copies.</desc>
       <title lang="EN">Mobile Transcode Rules</title>
     </plugin>
