@@ -226,12 +226,12 @@
   <plugins>
     <plugin name="BookmarkHistory" category="tools" creator="Martin Johnen" email="m.johnen@gmail.com" installations="353" link="http://forums.lyrion.org/showthread.php?102859-New-plugin-for-audio-bookmarks/" maxTarget="9.*" minTarget="7.6" sha="f7de9b4bcadf67d0b0cbea2cd4f14507bd8145e5" url="http://mjohnen.bplaced.net/repo/bookmarkhistory-1.2.26.zip" version="1.2.26">
       <desc lang="EN">Bookmark Plugin - Adds the possibility to bookmark audio files. Useful for radio dramas and audio books.</desc>
-      <desc lang="DE">Lesezeichen für kürzlich gehörte Alben. Nützlich für Hörspiele und Hörbücher.</desc>
+      <desc lang="DE">Lesezeichen fÃ¼r kÃ¼rzlich gehÃ¶rte Alben. NÃ¼tzlich fÃ¼r HÃ¶rspiele und HÃ¶rbÃ¼cher.</desc>
       <title lang="EN">Bookmarks</title>
     </plugin>
     <plugin name="DisableShuffle" category="playlists" creator="Martin Johnen" email="m.johnen@gmail.com" installations="72" link="http://forums.lyrion.org/showthread.php?102851-Plugin-to-suppress-quot-Shuffle-quot-quot-Repeat-quot-and-quot-Add-to-Playlist-quot-Modes" maxTarget="9.*" minTarget="7.6" sha="4913d1a55fcafab0b8cf2c0b3b3c720ea8c31bf6" url="http://mjohnen.bplaced.net/repo/disableshuffle-1.0.1.zip" version="1.0.1">
       <desc lang="EN">Allows to disable shuffle, repeat and &quot;add to playlist&quot; mode for all clients. You can allow or disable each of these modes in the plugin settings.</desc>
-      <desc lang="DE">Ermöglicht es die Shuffle, Repeat und &quot;an Playliste anhängen&quot;-Modi für alle Clients zu sperren. Sie können jeden dieser Modi in den Einstellungen des Plugins getrennt zulassen oder sperren.</desc>
+      <desc lang="DE">ErmÃ¶glicht es die Shuffle, Repeat und &quot;an Playliste anhÃ¤ngen&quot;-Modi fÃ¼r alle Clients zu sperren. Sie kÃ¶nnen jeden dieser Modi in den Einstellungen des Plugins getrennt zulassen oder sperren.</desc>
       <title lang="EN">Disable Shuffle</title>
     </plugin>
     <plugin name="iPeng" category="skin" creator="Joerg Schwieder" email="coolio@penguinlovesmusic.com" link="http://penguinlovesmusic.com" maxTarget="7.5+" minTarget="7.0a" sha="295a4d8e324a664fe5abd766e66ec85d371477b6" url="http://penguinlovesmusic.de/wp-content/uploads/2009/08/iPeng054.zip" version="0.5.4">
@@ -532,7 +532,7 @@
 </desc>
       <title lang="EN">Zvuk</title>
     </plugin>
-    <plugin name="yandex" category="musicservices" creator="Alexander Chernysh" email="chernysh.a@gmail.com" icon="https://chernyshalexander.github.io/YandexMusicLMS/yandex.png" installations="55" link="https://github.com/chernyshalexander/YandexMusicLMS" maxTarget="*" minTarget="7.9" sha="9e568f855cce3b0f7132f7409b43a9958836bf12" url="https://github.com/chernyshalexander/YandexMusicLMS/releases/download/v0.85/ym085.zip" version="0.85">
+    <plugin name="yandex" category="musicservices" creator="Alexander Chernysh" email="chernysh.a@gmail.com" icon="https://chernyshalexander.github.io/YandexMusicLMS/yandex.png" installations="55" link="https://github.com/chernyshalexander/YandexMusicLMS" maxTarget="*" minTarget="7.9" sha="decefcacf8ff55403c67a47f0c2c963280b789cb" url="https://github.com/chernyshalexander/YandexMusicLMS/releases/download/v0.86/ym086.zip" version="0.86">
       <desc lang="EN">A plugin to play Yandex Music on Lyrion Music Server (LMS).</desc>
       <title lang="EN">yandex</title>
     </plugin>
@@ -1427,8 +1427,8 @@
       <desc lang="DE">IR Blaster erlaubt es, andere Geraete (z.B. einen Verstaerker) mittels IR zu steuern, wenn gewisse Ereignisse eintreten (z.B. Ein- und Ausschalten oder Lautstaekeaenderung) der SB Classic, Transporter oder SB Touch.</desc>
       <title lang="EN">IR Blaster</title>
     </plugin>
-    <plugin name="1001Albums" category="musicservices" creator="Michael Herger" email="slim@herger.net" icon="https://raw.githubusercontent.com/michaelherger/1001Albums/master/HTML/EN/plugins/1001Albums/html/icon_svg.png" installations="907" link="https://1001albumsgenerator.com" maxTarget="*" minTarget="7.9.0" sha="69192840aa4d5d94a71e26ac10a8761aea60145b" url="https://www.herger.net/_data/1001Albums-1.7.0.zip" version="1.7.0">
-      <changes lang="EN">v1.7.0: add support for the SpotOn plugin (@woorszt).</changes>
+    <plugin name="1001Albums" category="musicservices" creator="Michael Herger" email="slim@herger.net" icon="https://raw.githubusercontent.com/michaelherger/1001Albums/master/HTML/EN/plugins/1001Albums/html/icon_svg.png" installations="907" link="https://1001albumsgenerator.com" maxTarget="*" minTarget="7.9.0" sha="dca10127bd21c94c4e67afa46a4ffa480c8174ac" url="https://www.herger.net/_data/1001Albums-1.8.0.zip" version="1.8.0">
+      <changes lang="EN">v1.8.0: add support for the Youtube (@PaulWebster).</changes>
       <desc lang="EN">A book with 1001 albums chosen by a panel of music critics to be the most important and influential in popular music. This plugin will help you listen to them all. One album a day.</desc>
       <title lang="EN">1001 Albums you must hear before you die</title>
     </plugin>
